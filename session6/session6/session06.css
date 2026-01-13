@@ -1,0 +1,18 @@
+.body{
+    font-family: cursive;
+    background-color: #fed7aa;
+}
+.tieude{
+    text-align: center;
+    background-color: #fde68a;
+}
+.menu{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    background-color: #f59e0b;
+}
+.footer{
+    text-align: center;
+    background-color: #78350f;
+}
